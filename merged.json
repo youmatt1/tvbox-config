@@ -1,5 +1,5 @@
-{
- "spider": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847",
+﻿{
+ "spider": "./jar/fan.txt;md5;e6c78bbbd60e50f611c9aac6ff273fd8",
  "spider2": "./jar/spider.jar;md5;4e4e7408ede9d8c782ba7a3e7fae32ae",
  "lives": [
   {
@@ -74,7 +74,7 @@
    "searchable": 0,
    "quickSearch": 0,
    "changeable": 0,
-   "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+   "jar": "./jar/fan.txt;md5;e6c78bbbd60e50f611c9aac6ff273fd8"
   },
   {
    "key": "玩偶",
@@ -90,7 +90,7 @@
     "siteUrl": "https://www.wogg.com/",
     "danMu": "弹"
    },
-   "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+   "jar": "./jar/fan.txt;md5;e6c78bbbd60e50f611c9aac6ff273fd8"
   },
   {
    "key": "YGP",
@@ -100,7 +100,7 @@
    "searchable": 0,
    "quickSearch": 0,
    "changeable": 0,
-   "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+   "jar": "./jar/fan.txt;md5;e6c78bbbd60e50f611c9aac6ff273fd8"
   },
   {
    "key": "alllive",
@@ -111,7 +111,7 @@
    "searchable": 0,
    "quickSearch": 0,
    "changeable": 0,
-   "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+   "jar": "./jar/fan.txt;md5;e6c78bbbd60e50f611c9aac6ff273fd8"
   },
   {
    "key": "抠搜",
@@ -125,7 +125,7 @@
     "Cloud-drive": "tvfan/Cloud-drive.txt",
     "from": "4k|auto"
    },
-   "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+   "jar": "./jar/fan.txt;md5;e6c78bbbd60e50f611c9aac6ff273fd8"
   },
   {
    "key": "UC",
@@ -139,7 +139,7 @@
     "Cloud-drive": "tvfan/Cloud-drive.txt",
     "from": "4k|auto"
    },
-   "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+   "jar": "./jar/fan.txt;md5;e6c78bbbd60e50f611c9aac6ff273fd8"
   },
   {
    "key": "原创",
@@ -151,7 +151,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 1,
-   "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+   "jar": "./jar/fan.txt;md5;e6c78bbbd60e50f611c9aac6ff273fd8"
   },
   {
    "key": "苹果",
@@ -162,7 +162,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 1,
-   "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+   "jar": "./jar/fan.txt;md5;e6c78bbbd60e50f611c9aac6ff273fd8"
   },
   {
    "key": "糯米",
@@ -173,7 +173,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 1,
-   "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+   "jar": "./jar/fan.txt;md5;e6c78bbbd60e50f611c9aac6ff273fd8"
   },
   {
    "key": "白白",
@@ -185,7 +185,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 1,
-   "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+   "jar": "./jar/fan.txt;md5;e6c78bbbd60e50f611c9aac6ff273fd8"
   },
   {
    "key": "文采",
@@ -197,7 +197,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 1,
-   "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+   "jar": "./jar/fan.txt;md5;e6c78bbbd60e50f611c9aac6ff273fd8"
   },
   {
    "key": "神车",
@@ -209,7 +209,7 @@
    "quickSearch": 0,
    "changeable": 0,
    "ext": "rfOX1voDIQhH8epBwtCFsq+8syyZ18T30GkibomjS1xHcE9fpWU7oKJ1cO9K0M5hrnOHZ9dKjiJz5HEyTr57RZHCqunfFT7jH/mEy+uqVyo=",
-   "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+   "jar": "./jar/fan.txt;md5;e6c78bbbd60e50f611c9aac6ff273fd8"
   },
   {
    "key": "Lib",
@@ -224,7 +224,7 @@
     "Cloud-drive": "tvfan/Cloud-drive.txt",
     "from": "4k|auto"
    },
-   "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+   "jar": "./jar/fan.txt;md5;e6c78bbbd60e50f611c9aac6ff273fd8"
   },
   {
    "key": "厂长",
@@ -236,7 +236,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 1,
-   "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+   "jar": "./jar/fan.txt;md5;e6c78bbbd60e50f611c9aac6ff273fd8"
   },
   {
    "key": "溢彩",
@@ -248,7 +248,7 @@
    "quickSearch": 1,
    "changeable": 1,
    "ext": "rfOb1uAWbkRHp7hdxprG9un3+T/f19e82TUvZMviAElDfhsS/jcju7U0fe1MnN1h63CTaYIPjmEw9C0qVsgBO8um85+eGlSkG/r2q6m0DA==",
-   "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+   "jar": "./jar/fan.txt;md5;e6c78bbbd60e50f611c9aac6ff273fd8"
   },
   {
    "key": "比特",
@@ -259,7 +259,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 1,
-   "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+   "jar": "./jar/fan.txt;md5;e6c78bbbd60e50f611c9aac6ff273fd8"
   },
   {
    "key": "低端",
@@ -271,7 +271,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 1,
-   "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+   "jar": "./jar/fan.txt;md5;e6c78bbbd60e50f611c9aac6ff273fd8"
   },
   {
    "key": "萌米",
@@ -284,7 +284,7 @@
    "quickSearch": 1,
    "changeable": 1,
    "ext": "uqGL1bNENEIVq+dC1p/Y9uWjuA==",
-   "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+   "jar": "./jar/fan.txt;md5;e6c78bbbd60e50f611c9aac6ff273fd8"
   },
   {
    "key": "兄弟",
@@ -296,7 +296,7 @@
    "quickSearch": 1,
    "filterable": 1,
    "ext": "rfOb1uAWbkRHp7hdxprG9un3+SLP183q3ik3cJDiAwlFdF8L6SIvrvc9LrpTyIg76T7QJZdEkWNj43wiSaA0TJyQpu2IF2jsSLWFx7WkAmG40hFxJ1tI+Jf+EVG8DtoDRcNi+TtVGULnWrSz3EWnVcxR3EJhXnrwYWe1kJtNW5txuHAO",
-   "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+   "jar": "./jar/fan.txt;md5;e6c78bbbd60e50f611c9aac6ff273fd8"
   },
   {
    "key": "热播",
@@ -309,7 +309,7 @@
    "quickSearch": 1,
    "changeable": 1,
    "ext": "uqGL1bNENExT7/hGxpSE5qU=",
-   "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+   "jar": "./jar/fan.txt;md5;e6c78bbbd60e50f611c9aac6ff273fd8"
   },
   {
    "key": "欢视",
@@ -322,7 +322,7 @@
    "quickSearch": 1,
    "changeable": 1,
    "ext": "uqGL1bNENExT9fFAy5mE5qU=",
-   "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+   "jar": "./jar/fan.txt;md5;e6c78bbbd60e50f611c9aac6ff273fd8"
   },
   {
    "key": "贱贱",
@@ -334,7 +334,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 0,
-   "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+   "jar": "./jar/fan.txt;md5;e6c78bbbd60e50f611c9aac6ff273fd8"
   },
   {
    "key": "新6V",
@@ -346,7 +346,7 @@
    "quickSearch": 1,
    "changeable": 0,
    "ext": "https://www.xb6v.com/",
-   "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+   "jar": "./jar/fan.txt;md5;e6c78bbbd60e50f611c9aac6ff273fd8"
   },
   {
    "key": "Dm84",
@@ -357,7 +357,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 1,
-   "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+   "jar": "./jar/fan.txt;md5;e6c78bbbd60e50f611c9aac6ff273fd8"
   },
   {
    "key": "Ysj",
@@ -368,7 +368,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 1,
-   "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+   "jar": "./jar/fan.txt;md5;e6c78bbbd60e50f611c9aac6ff273fd8"
   },
   {
    "key": "Anime1",
@@ -379,7 +379,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 1,
-   "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+   "jar": "./jar/fan.txt;md5;e6c78bbbd60e50f611c9aac6ff273fd8"
   },
   {
    "key": "926",
@@ -392,7 +392,7 @@
    "style": {
     "type": "list"
    },
-   "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+   "jar": "./jar/fan.txt;md5;e6c78bbbd60e50f611c9aac6ff273fd8"
   },
   {
    "key": "88",
@@ -405,7 +405,7 @@
    "style": {
     "type": "list"
    },
-   "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+   "jar": "./jar/fan.txt;md5;e6c78bbbd60e50f611c9aac6ff273fd8"
   },
   {
    "key": "看球",
@@ -418,7 +418,7 @@
    "style": {
     "type": "list"
    },
-   "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+   "jar": "./jar/fan.txt;md5;e6c78bbbd60e50f611c9aac6ff273fd8"
   },
   {
    "key": "Aid",
@@ -432,7 +432,7 @@
     "type": "rect",
     "ratio": 3.8
    },
-   "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+   "jar": "./jar/fan.txt;md5;e6c78bbbd60e50f611c9aac6ff273fd8"
   },
   {
    "key": "YpanSo",
@@ -446,7 +446,7 @@
     "Cloud-drive": "tvfan/Cloud-drive.txt",
     "from": "4k|auto"
    },
-   "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+   "jar": "./jar/fan.txt;md5;e6c78bbbd60e50f611c9aac6ff273fd8"
   },
   {
    "key": "xzso",
@@ -460,7 +460,7 @@
     "Cloud-drive": "tvfan/Cloud-drive.txt",
     "from": "4k|auto"
    },
-   "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+   "jar": "./jar/fan.txt;md5;e6c78bbbd60e50f611c9aac6ff273fd8"
   },
   {
    "key": "米搜",
@@ -474,7 +474,7 @@
     "Cloud-drive": "tvfan/Cloud-drive.txt",
     "from": "4k|auto"
    },
-   "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+   "jar": "./jar/fan.txt;md5;e6c78bbbd60e50f611c9aac6ff273fd8"
   },
   {
    "key": "夸搜",
@@ -489,7 +489,7 @@
     "Cloud-drive": "tvfan/Cloud-drive.txt",
     "from": "4k|auto"
    },
-   "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+   "jar": "./jar/fan.txt;md5;e6c78bbbd60e50f611c9aac6ff273fd8"
   },
   {
    "key": "Aliso",
@@ -503,7 +503,7 @@
     "Cloud-drive": "tvfan/Cloud-drive.txt",
     "from": "4k|auto"
    },
-   "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+   "jar": "./jar/fan.txt;md5;e6c78bbbd60e50f611c9aac6ff273fd8"
   },
   {
    "key": "YiSo",
@@ -517,7 +517,7 @@
     "Cloud-drive": "tvfan/Cloud-drive.txt",
     "from": "4k|auto"
    },
-   "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+   "jar": "./jar/fan.txt;md5;e6c78bbbd60e50f611c9aac6ff273fd8"
   },
   {
    "key": "push_agent",
@@ -530,7 +530,7 @@
     "Cloud-drive": "tvfan/Cloud-drive.txt",
     "from": "4k|auto"
    },
-   "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+   "jar": "./jar/fan.txt;md5;e6c78bbbd60e50f611c9aac6ff273fd8"
   },
   {
    "key": "csp_AList",
@@ -542,7 +542,7 @@
    "filterable": "1",
    "changeable": 0,
    "ext": "./json/alist.json",
-   "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+   "jar": "./jar/fan.txt;md5;e6c78bbbd60e50f611c9aac6ff273fd8"
   },
   {
    "key": "百度",
